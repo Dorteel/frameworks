@@ -1,0 +1,11 @@
+/build/
+/install/
+/log/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+/state/
+/private/
+/models/
+/library/
+/backups/
