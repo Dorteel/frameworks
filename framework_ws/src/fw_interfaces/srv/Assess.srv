@@ -1,0 +1,6 @@
+string<=64 assessment_id
+string<=64 trial_id
+string<=16 verdict
+string<=512 correction
+---
+string<=24 code

@@ -1,0 +1,14 @@
+string<=64 job_id
+string<=64 candidate_id
+string<=64 suite_id
+uint32 max_seconds
+---
+string<=24 code
+string<=64 report_id
+uint32 passed
+uint32 failed
+string<=1024 summary
+---
+string<=48 phase
+uint32 completed
+uint32 total

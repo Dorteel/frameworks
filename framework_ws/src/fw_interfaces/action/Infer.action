@@ -1,0 +1,13 @@
+string<=64 job_id
+string<=32 profile
+string<=16384 prompt
+uint32 max_tokens
+uint32 max_seconds
+---
+string<=24 code
+string<=4096 text
+string<=64 version_id
+---
+string<=48 phase
+uint32 completed
+uint32 total

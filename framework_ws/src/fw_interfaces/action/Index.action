@@ -1,0 +1,12 @@
+string<=64 job_id
+string<=64 collection_id
+uint32 max_items
+---
+string<=24 code
+uint32 indexed
+uint32 skipped
+string<=64 manifest_id
+---
+string<=48 phase
+uint32 completed
+uint32 total

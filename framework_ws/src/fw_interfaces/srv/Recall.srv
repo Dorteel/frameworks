@@ -1,0 +1,10 @@
+string<=64 skill
+string<=64 trial_id
+uint8 limit
+---
+string<=24 code
+Trial[<=4] trials
+string<=64[<=4] assessment_ids
+string<=16[<=4] verdicts
+string<=512[<=4] corrections
+Lesson[<=4] lessons

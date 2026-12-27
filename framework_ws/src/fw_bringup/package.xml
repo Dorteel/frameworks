@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>fw_bringup</name>
+  <version>0.1.0</version>
+  <description>Compose and qualify the system in stages.</description>
+  <maintainer email="maintainer@example.invalid">Workspace maintainer</maintainer>
+  <license>LicenseRef-Unspecified</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>fw_interfaces</exec_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>fw_home</exec_depend>
+  <exec_depend>fw_library</exec_depend>
+  <exec_depend>fw_console</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

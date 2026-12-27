@@ -1,0 +1,9 @@
+string<=24 kind
+string<=80 item
+uint8 limit
+---
+string<=24 code
+Entry[<=12] entries
+bool total_valid
+float64 total_amount
+string<=32 unit

@@ -1,0 +1,6 @@
+string<=64 decision_id
+string<=64 lesson_id
+string<=64 report_id
+string<=16 decision
+---
+string<=24 code

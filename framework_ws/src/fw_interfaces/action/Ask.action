@@ -1,0 +1,13 @@
+string<=64 job_id
+string<=1024 question
+string<=64 skill
+uint32 max_seconds
+---
+string<=24 code
+string<=4096 answer
+Hit[<=8] citations
+string<=64 trial_id
+---
+string<=48 phase
+uint32 completed
+uint32 total

@@ -1,0 +1,15 @@
+string<=64 job_id
+string<=64 trial_id
+string<=64 skill
+string<=24 strategy
+uint32 max_seconds
+---
+string<=24 code
+string<=64 lesson_id
+string<=64 candidate_id
+string<=64 report_id
+string<=1024 summary
+---
+string<=48 phase
+uint32 completed
+uint32 total

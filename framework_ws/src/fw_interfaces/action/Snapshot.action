@@ -1,0 +1,13 @@
+string<=64 job_id
+string<=16 operation
+string<=64 target_id
+string<=64 snapshot_id
+---
+string<=24 code
+string<=64 result_id
+uint64 verified_bytes
+string<=256 detail
+---
+string<=48 phase
+uint32 completed
+uint32 total

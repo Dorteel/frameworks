@@ -1,0 +1,6 @@
+string<=256 query
+string<=64 source_id
+uint8 limit
+---
+string<=24 code
+Hit[<=8] hits
