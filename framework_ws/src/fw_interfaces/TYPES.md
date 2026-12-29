@@ -334,3 +334,25 @@ string<=48 phase
 uint32 completed
 uint32 total
 ```
+
+## [action/Listen.action](action/Listen.action)
+
+```text
+uint32 max_seconds
+---
+string<=24 code
+string<=1024 text
+---
+string<=48 phase
+```
+
+## [action/Speak.action](action/Speak.action)
+
+```text
+string<=4096 text
+uint32 max_seconds
+---
+string<=24 code
+---
+string<=48 phase
+```

@@ -1,0 +1,6 @@
+string<=4096 text
+uint32 max_seconds
+---
+string<=24 code
+---
+string<=48 phase
