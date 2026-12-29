@@ -9,6 +9,10 @@
   <buildtool_depend>ament_cmake_python</buildtool_depend>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>fw_interfaces</exec_depend>
+  <exec_depend>fw_ears</exec_depend>
+  <exec_depend>fw_voice</exec_depend>
+  <exec_depend>fw_assistant</exec_depend>
+  <exec_depend>fw_presence</exec_depend>
   <test_depend>ament_cmake_pytest</test_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>ros2launch</exec_depend>

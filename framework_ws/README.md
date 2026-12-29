@@ -2,9 +2,15 @@
 
 A ROS 2 workshop for a human and a small local language model working offline. Start by finding an object in a two-line notebook. Finish by teaching the model how to test a proposed improvement, show the evidence to its operator and recover the previous version.
 
-**What runs today** — Twelve buildable packages, the shared interface bindings, a synthetic catalog, a cancellable lookup action, a terminal client, a pure power-budget function and tests. The demo needs no external model, station, network connection or personal library.
+**What runs today** — Sixteen workshop packages including an optional voice assistant, the shared interface bindings, a synthetic catalog, a cancellable lookup action, a terminal client, a pure power-budget function and tests. The demo needs no external model, station, network connection or personal library.
 
 **What the apprentice builds** — The field nodes, local model backend, real media adapters, sensors, journal, isolated test runner and recovery system are recipes. No operating thresholds have been set for a real installation. This repository does not control power equipment or provide a qualified life-safety system.
+
+## Talk to Atlas
+
+Run `tools/setup_voice.sh` then `tools/voice.sh --once "Where is the spare pencil?"` on a ROS 2 Jazzy system. Follow the [voice setup and controls](docs/VOICE.md) for microphone input, spoken replies, the “Hey Atlas” wake phrase and optional local chat.
+
+The four packages handle [capture and transcription](src/fw_ears/COOKBOOK.md), [conversation](src/fw_assistant/COOKBOOK.md), [speech output](src/fw_voice/COOKBOOK.md) and [interaction state](src/fw_presence/COOKBOOK.md).
 
 ## Run the first lookup
 

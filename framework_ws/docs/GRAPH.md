@@ -1,6 +1,6 @@
 # The ROS 2 graph
 
-All names below are relative to namespace `/fw`. A node name doubles as its installed executable. Each row describes a **target** connection. Only the small [demo](../README.md) runs today. Both sides import types from `fw_interfaces`. Open the [schemas](../src/fw_interfaces/TYPES.md) and [operating rules](CONTRACTS.md) beside the owning cookbook.
+All names below are relative to namespace `/fw`. A node name doubles as its installed executable. Each row describes a **target** connection. The [lookup demo](../README.md) and [voice assistant](VOICE.md) run in separate namespaces. Both sides import types from `fw_interfaces`. Open the [schemas](../src/fw_interfaces/TYPES.md) and [operating rules](CONTRACTS.md) beside the owning cookbook.
 
 ## Topics
 
@@ -12,6 +12,16 @@ These four streams are replaceable samples. Use reliable, volatile, keep-last 1 
 | `power/budget` | Budget | [governor](../src/fw_power/COOKBOOK.md) | sentinel, desk | Every 1 s, expire after 3 s. Publish the station ceiling even on sensor loss. |
 | `host/health` | Health | [probe](../src/fw_watch/COOKBOOK.md) | sentinel, desk | Every 2 s, expire after 6 s. Report temperature, available memory and storage. |
 | `host/mode` | Mode | [sentinel](../src/fw_watch/COOKBOOK.md) | desk, coordinator, engine, catalog, tutor, runner, keeper | Every 1 s and immediately on a downgrade, expire after 3 s. Each reader independently stops expensive work on loss. |
+
+## Atlas demo
+
+Launch under `/atlas`. The [presence](../src/fw_presence/COOKBOOK.md) terminal publishes `voice/state` as `std_msgs/msg/String` on changes with reliable, volatile, keep-last 1. It is for display only. The coordinator and catalog are the same demo executables as under `/demo`. Here the assistant also calls `ask`. All three voice actions use the ROS defaults.
+
+| Action | Type | Server | Client | Outcome |
+|---|---|---|---|---|
+| `voice/listen` | Listen | [ears](../src/fw_ears/COOKBOOK.md) | presence | One transcript or EMPTY within 1–40 s. |
+| `voice/ask` | Ask | [assistant](../src/fw_assistant/COOKBOOK.md) | presence | Cited lookup or optional local chat within 1–35 s. |
+| `voice/speak` | Speak | [voice](../src/fw_voice/COOKBOOK.md) | presence | Synthesize and play a reply within 1–90 s. |
 
 ## Services
 

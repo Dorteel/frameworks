@@ -20,6 +20,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/LogEntry.srv"
   "srv/ReadField.srv"
   "action/Ask.action"
+  "action/Listen.action"
+  "action/Speak.action"
   "action/Infer.action"
   "action/Index.action"
   "action/Check.action"
