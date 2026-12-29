@@ -1,0 +1,8 @@
+float32 duration_seconds
+string filename
+---
+bool success
+string message
+string path
+---
+float32 elapsed_seconds

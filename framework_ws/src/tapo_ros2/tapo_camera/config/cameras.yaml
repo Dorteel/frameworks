@@ -1,0 +1,15 @@
+cameras:
+  camera1:
+    host: 192.168.178.154
+    username: camera-tapo1
+    namespace: /room/camera1
+    stream: stream2
+    transport: tcp
+    enabled: true
+  camera2:
+    host: 192.168.178.118
+    username: camera-tapo2
+    namespace: /room/camera2
+    stream: stream2
+    transport: tcp
+    enabled: true

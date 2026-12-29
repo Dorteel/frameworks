@@ -1,0 +1,6 @@
+string filename
+float32 max_age_seconds
+---
+bool success
+string message
+string path

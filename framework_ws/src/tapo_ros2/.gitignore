@@ -1,0 +1,5 @@
+credentials.yaml
+credentials.local.yaml
+.env
+__pycache__/
+*.pyc
